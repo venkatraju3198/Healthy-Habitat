@@ -1,0 +1,18 @@
+body {
+  background: #f0f8f0;
+}
+.navbar-brand {
+  font-weight: bold;
+}
+.card {
+  border-radius: 1rem;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+.btn-success {
+  background: #28a745;
+  border: none;
+}
+.table thead {
+  background: #28a745;
+  color: white;
+}
